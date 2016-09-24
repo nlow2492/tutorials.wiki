@@ -3,5 +3,5 @@
 ##Table of Page Content
 
 ###Description: This table of contents list all the topics with useful tutorials to be found on the page bar on the right.
-0 Github
-0
+39 Github
+39 Random
