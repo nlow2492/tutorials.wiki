@@ -1,7 +1,7 @@
 #Welcome to my Tutorials Wiki!
 
-The pages on the side bar to the right will list different topics that I have found useful tutorials for.
+##Table of Page Content
 
-###Table of Page Content
+###Description: This table of contents list all the topics with useful tutorials to be found on the page bar on the right.
 0 Github
 0
